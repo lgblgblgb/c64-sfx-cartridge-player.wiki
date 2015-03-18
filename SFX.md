@@ -2,11 +2,11 @@
 
 This cartridge allowed for C64 to have even more music capabilities than using its SID chip. Please read [this wiki entry](AdLib) as well.
 
-However we need YM3812 chip as it's [described here](hardware#Modifying%20your%20SFX%20cartridge%20to%20have%20YM3812%20chip.md).
+However we need YM3812 chip as it's [described here](hardware#Modifying%20your%20SFX%20cartridge%20to%20have%20YM3812%20chip).
 
 Additional information on this hardware: http://www.floodgap.com/retrobits/ckb/secret/sfx.html
 
-More hardware related information (including the possibility to build an SFX Cartridge compatible stuff using a spare AdLib ISA card for PC): [hardware](hardware.md).
+More hardware related information (including the possibility to build an SFX Cartridge compatible stuff using a spare AdLib ISA card for PC): [hardware](hardware).
 
 ## Details ##
 
@@ -36,4 +36,4 @@ Of course, if you have enough code between the accesses anyway, you don't need t
 
 Currently I am not interesed in other nice features of the cartridge, like the piano-keyboard which can be also queried from your program.
 
-About the meaning of the registers you can select then read/write: it's really same as with AdLib, so any AdLib documentation can tell that (again: it's true if you have YM3812 chip installed. If not, some features will be missed, no OPL2, also the [AdLib](AdLib.md)'s detection method described by some resources won't work with the C64 then!). For more information, visit the link can be found [on this page](AdLib.md).
+About the meaning of the registers you can select then read/write: it's really same as with AdLib, so any AdLib documentation can tell that (again: it's true if you have YM3812 chip installed. If not, some features will be missed, no OPL2, also the [AdLib](AdLib)'s detection method described by some resources won't work with the C64 then!). For more information, visit the link can be found [on this page](AdLib).

@@ -2,23 +2,23 @@
 
 **Wiki Topics**
   * Hardware related
-    * [Hardware related summary](hardware.md)
-    * [SFX Sound Expander cartridge for C64](SFX.md)
-    * [AdLib sound card for PCs](AdLib.md)
-    * ["My story" - the history of the project and plans](story.md)
+    * [Hardware related summary](hardware)
+    * [SFX Sound Expander cartridge for C64](SFX)
+    * [AdLib sound card for PCs](AdLib)
+    * ["My story" - the history of the project and plans](story)
   * Software related
-    * [AdPlug player](AdPlug.md)
-    * [VICE CBM emulator](VICE.md)
-    * [C compiler and assembler for 6502](cc65.md)
+    * [AdPlug player](AdPlug)
+    * [VICE CBM emulator](VICE)
+    * [C compiler and assembler for 6502](cc65)
     * My player for C64 + tools
-      * [Demo of the player (video)](demo.md)
-      * [Download/compilation](download.md)
-      * [C64 software (the player) and other tools of mine](softwares.md)
+      * [Demo of the player (video)](demo)
+      * [Download/compilation](download)
+      * [C64 software (the player) and other tools of mine](softwares)
   * Formats
-    * [IMF](IMF.md)
-    * [DRO](DRO.md)
-    * [S3M](S3M.md)
-    * [S3MAL - Simplified AdLib S3M based "format"](S3MAL.md)
+    * [IMF](IMF)
+    * [DRO](DRO)
+    * [S3M](S3M)
+    * [S3MAL - Simplified AdLib S3M based "format"](S3MAL)
 
 **External resources**
 

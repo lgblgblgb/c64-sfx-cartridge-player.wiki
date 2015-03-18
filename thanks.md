@@ -2,5 +2,5 @@
 
 I would like to thank for the help for the following people:
 
-  * to Raj for testing it on a [real hardware](SFX.md) :)
-  * to Soci for suggesting devel version of [VICE](VICE.md) to test with
+  * to Raj for testing it on a [real hardware](SFX) :)
+  * to Soci for suggesting devel version of [VICE](VICE) to test with
