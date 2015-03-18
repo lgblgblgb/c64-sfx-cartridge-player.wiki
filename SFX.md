@@ -1,6 +1,6 @@
 # The SFX Sound Expander cartridge for C64 #
 
-This cartridge allowed for C64 to have even more music capabilities than using its SID chip. Please read [this wiki entry](AdLib.md) as well.
+This cartridge allowed for C64 to have even more music capabilities than using its SID chip. Please read [this wiki entry](AdLib) as well.
 
 However we need YM3812 chip as it's [described here](hardware#Modifying%20your%20SFX%20cartridge%20to%20have%20YM3812%20chip.md).
 
